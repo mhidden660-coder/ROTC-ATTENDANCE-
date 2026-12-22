@@ -1,0 +1,14 @@
+ADSSU ROTC V2.1 — START HERE
+
+For the safest upgrade from V1.1:
+1. Back up rotc_attendance in phpMyAdmin.
+2. Back up C:\xampp\htdocs\rotc, including cadet photos.
+3. Import migrations\upgrade_v1_1_to_v2_1.sql into the EXISTING database once.
+4. Run INSTALL-TO-XAMPP.bat from this project root to build and deploy the frontend/PHP app.
+5. Start Apache and MySQL; open http://localhost/rotc/.
+
+DO NOT import database.sql into the existing database. That file is for a brand-new empty database only.
+
+For React development, run npm.cmd install and npm.cmd run dev from the folder containing package.json, then open http://localhost:5173.
+
+See README.md and docs\V2.1-UPGRADE.md for prerequisites, credentials for a fresh install, testing, and security precautions.

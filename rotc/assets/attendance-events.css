@@ -1,0 +1,18 @@
+.rotc-inout-help { margin: 7px 0 0; color: var(--muted, #647267); font-size: .82rem; line-height: 1.45; }
+.rotc-inout-event-history { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border, #dfe5dc); }
+.rotc-inout-log-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+.rotc-inout-log-heading h3 { margin:0; color:var(--text, #203d2b); font-size:1rem; }
+.rotc-inout-log-heading p,.rotc-inout-log-note { margin:4px 0 0; color:var(--muted, #647267); font-size:.8rem; line-height:1.45; }
+.rotc-inout-log-heading button { flex:0 0 auto; min-height:36px; padding:7px 13px; border:1px solid var(--border, #cfd8cc); border-radius:9px; background:var(--surface, #fff); color:var(--text, #203d2b); font-weight:650; cursor:pointer; }
+.rotc-inout-log-table-wrap { max-width:100%; overflow-x:auto; border:1px solid var(--border, #dfe5dc); border-radius:10px; }
+.rotc-inout-event-history table { width:100%; min-width:520px; border-collapse:collapse; font-size:.84rem; }
+.rotc-inout-event-history th,.rotc-inout-event-history td { padding:9px 11px; border-bottom:1px solid var(--border, #e4e9e1); text-align:left; white-space:nowrap; }
+.rotc-inout-event-history th { background:var(--surface-soft, #f4f7f2); color:var(--text, #203d2b); font-weight:700; }
+.rotc-inout-event-history tr:last-child td { border-bottom:0; }
+.rotc-inout-event-history .rotc-event-in { color:#176c3b; font-weight:800; }
+.rotc-inout-event-history .rotc-event-out { color:#9a5b12; font-weight:800; }
+@media (max-width:640px) {
+  .rotc-inout-log-heading { align-items:flex-start; }
+  .rotc-inout-log-heading button { min-height:40px; }
+  .rotc-inout-event-history { margin-top:16px; }
+}

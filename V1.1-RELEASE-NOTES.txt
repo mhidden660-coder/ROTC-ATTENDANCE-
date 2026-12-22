@@ -1,0 +1,3 @@
+V1.1 was the prior release with a live Asia/Manila dashboard clock and responsive phone/tablet layouts.
+
+This project is now V2.1. See V2.1-RELEASE-NOTES.txt and docs/V2.1-UPGRADE.md for the current release details and database migration procedure.

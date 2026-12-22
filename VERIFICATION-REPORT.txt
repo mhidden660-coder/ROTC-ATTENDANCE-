@@ -1,0 +1,28 @@
+ADSSU ROTC ATTENDANCE & CADET MANAGEMENT SYSTEM — V2.1 VERIFICATION
+
+STATIC SOURCE CHECKS
+- All 31 frontend JavaScript/JSX source files parsed with the TypeScript JSX parser: PASS.
+- All PHP API files passed `php -l`: PASS.
+- PHP attendance sequence test: PASS.
+- PHP cadet name / Student ID search test: PASS.
+- Fresh-install schema and additive V1.1 -> V2.1 migration checks: PASS.
+- V2.1 feature-integrity test (closed-session Absent gate, session-roster exports, Excel endpoints, announcement receipt counts): PASS.
+- Word DOCX and Excel workbook fixture generation tests: PASS.
+- Frontend unit tests: 6 passed, 0 failed.
+
+DATABASE NOTES
+- `migrations/upgrade_v1_1_to_v2_1.sql` is an additive, one-time V1.1 upgrade script.
+- Root `database.sql` is destructive and only for a brand-new empty database.
+- The upgrade migration is designed for MySQL 8.0+ or MariaDB 10.5+.
+- A live import was not executed because no MySQL/MariaDB server or PDO MySQL driver is available in this build environment.
+
+FRONTEND BUILD NOTES
+- A fresh Vite production build could not be completed in this environment because the npm dependency installation timed out before Vite and its platform packages were fully installed.
+- The target Windows machine should run `npm.cmd install` then `npm.cmd run build` (Node.js 24+ required), or run `INSTALL-TO-XAMPP.bat`.
+
+NOT YET VERIFIED IN THIS ENVIRONMENT
+- Live MySQL migration/import and database backup restore.
+- Browser acceptance testing against a running PHP/MySQL server.
+- Actual phone-camera QR scanning and physical printer output.
+
+The passing static tests do not replace the acceptance checklist in `docs/V2.1-UPGRADE.md`. Back up the current database and `rotc/uploads/cadet-photos` before migration, and test with non-production records first.

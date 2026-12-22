@@ -1,0 +1,31 @@
+ADSSU ROTC ATTENDANCE & CADET MANAGEMENT SYSTEM — V2.1
+
+Major upgrade from V1.1. The project retains React/Vite + PHP + MySQL/MariaDB and preserves the two account roles: Admin / S1 Personnel (admin) and Cadet (cadet).
+
+ADMIN / S1
+- Redesigned operational dashboard with Asia/Manila clock and live database/session statistics.
+- Session-based training with configurable attendance open time, grace period, close time, activity type, location, and multi-platoon targeting.
+- Session roster snapshots preserve historical platoon membership and prevent future transfers rewriting old records.
+- Open/close/cancel workflow; closing finalizes rostered non-attendees as Absent.
+- QR IN/OUT attendance, duplicate protection, attendance correction with reason, append-only scan log.
+- Cadet CRUD, CSV bulk registration, unique Student ID checks, one-time temporary credentials, enable/disable, reset login, archive/restore, platoon transfer history.
+- Platoon archive/restore.
+- Announcements to all cadets, multiple platoons, or selected cadets; priority, scheduling, expiry, archive, and read receipts.
+- Cadet correction request review, reports, CSV/Excel/Word/PDF exports, audit view, and SQL backup download.
+
+CADET
+- Responsive personal dashboard, profile, QR ID, training schedule, attendance history, and account security.
+- Targeted announcement feed with unread/read tracking.
+- Attendance correction request submission and request history.
+
+DATABASE
+- Additive upgrade migration: migrations/upgrade_v1_1_to_v2_1.sql.
+- Fresh-install schema: database.sql (destructive; new empty database only).
+- Existing V1.1 data is preserved by the migration. Existing past sessions without a saved complete roster are not treated as verified absences or included in percentage denominators.
+- SQL migration is intended to be run once after a full backup. Do not blindly rerun if interrupted.
+
+TESTING NOTES
+- PHP API syntax lint: passed.
+- PHP tests: attendance flow, search, and schema/migration checks.
+- Frontend unit tests: six existing utility/clock tests.
+- The build and live MySQL import must be verified on the target Windows/XAMPP installation. Do not treat static tests as operational approval.

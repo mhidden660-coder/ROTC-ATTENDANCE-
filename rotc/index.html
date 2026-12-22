@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      try {
+        if (localStorage.getItem('adssu-rotc-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch {
+        // Theme preference storage may be unavailable in private browsing.
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Black+Ops+One&display=swap" rel="stylesheet" />
+    <!-- Geist is the interface typeface and Geist Mono is used for IDs, times and counts.
+         Black Ops One is used only on the printed ID card artwork. -->
+    <meta name="theme-color" content="#06372a" />
+    <meta name="description" content="ADSSU ROTC attendance, cadet records, training sessions, announcements, QR scanning, and training management system." />
+    <link rel="icon" type="image/webp" href="./adssu-rotc-logo.webp" />
+    <title>ADSSU ROTC V2.1 | Attendance and Cadet Management</title>
+    <script type="module" crossorigin src="./assets/index--kAnsFxL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BEx6R8W5.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="root"></div>
+  </body>
+</html>
